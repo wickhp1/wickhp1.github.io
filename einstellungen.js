@@ -1,5 +1,5 @@
-// Nach dem Launch hier eintragen, speichern, Seite neu hochladen.
+// Adresse und Links der Website
 window.WICK = {
-  contract: "", // deine Contract-Adresse
-  x: "https://x.com/wickhp1",        // Link zu deinem X-Profil, z. B. "https://x.com/deinname"
+  contract: "QJprHcWRtTJLu3Bdqa73N9Ewp7zWwqRSfr17JFHpump", // Contract-Adresse auf Solana
+  x: "https://x.com/wickhp1",
 };
